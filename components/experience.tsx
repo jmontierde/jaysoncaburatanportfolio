@@ -19,18 +19,20 @@ export function Experience() {
                   job.current ? "bg-accent ring-4 ring-bg" : "border border-muted bg-bg ring-4 ring-bg"
                 }`}
               />
-              <div className="flex flex-col gap-1 sm:flex-row sm:items-baseline sm:justify-between sm:gap-6">
-                <h3 className="text-[1.375rem] font-semibold leading-snug tracking-[-0.01em] text-ink sm:text-[1.625rem]">
+              <div className="grid gap-x-6 sm:grid-cols-[minmax(0,1fr)_auto] lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)] lg:grid-rows-[auto_auto_1fr] lg:gap-x-10">
+                <h3 className="text-[1.375rem] font-semibold leading-snug tracking-[-0.01em] text-ink sm:col-start-1 sm:row-start-1 sm:text-[1.625rem]">
                   {job.role}, <span className="font-normal text-body">{job.company}</span>
                 </h3>
-                <p className="shrink-0 font-mono tabular text-[0.8125rem] text-muted">
+                <p
+                  className={`mt-1 font-mono tabular text-[0.8125rem] text-muted sm:col-start-2 sm:row-start-1 sm:mt-0 sm:self-baseline sm:justify-self-end ${
+                    job.previews?.length ? "lg:hidden" : ""
+                  }`}
+                >
                   {job.dates}
                 </p>
-              </div>
-              <p className="mt-1.5 text-[0.8125rem] text-muted">{job.location}</p>
+                <p className="mt-1.5 text-[0.8125rem] text-muted sm:col-start-1 sm:row-start-2">{job.location}</p>
 
-              <div className={`mt-6 grid gap-10 ${job.previews?.length ? "lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]" : ""}`}>
-                <div className="max-w-[44rem]">
+                <div className="mt-6 max-w-[44rem] sm:col-span-2 sm:row-start-3 lg:col-span-1 lg:col-start-1">
                   <p className="text-[1.0625rem] leading-relaxed text-body sm:text-lg">{job.overview}</p>
                   {job.points.length > 0 && (
                     <ul className="mt-5 space-y-3">
@@ -46,7 +48,12 @@ export function Experience() {
                     <TechList items={job.stack} brand />
                   </div>
                 </div>
-                {job.previews?.length ? <ExperiencePreview previews={job.previews} /> : null}
+                {job.previews?.length ? (
+                  <div className="mt-10 sm:col-span-2 sm:row-start-4 lg:col-span-1 lg:col-start-2 lg:row-span-3 lg:row-start-1 lg:mt-0">
+                    <p className="mb-4 hidden pt-2 text-right font-mono tabular text-[0.8125rem] text-muted lg:block">{job.dates}</p>
+                    <ExperiencePreview previews={job.previews} />
+                  </div>
+                ) : null}
               </div>
             </li>
           ))}

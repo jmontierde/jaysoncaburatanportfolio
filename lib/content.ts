@@ -235,7 +235,7 @@ export type Experience = {
   overview: string;
   points: string[];
   stack: string[];
-  previews?: { label: string; shot: Shot; caption: string }[];
+  previews?: { label: string; video: string; description: string; url: string }[];
 };
 
 export const experiences: Experience[] = [
@@ -254,6 +254,14 @@ export const experiences: Experience[] = [
       "Partner with stakeholders to plan, build, and ship web application features end to end, from requirements to production.",
     ],
     stack: ["Next.js", "TypeScript", "Convex", "Tailwind CSS", "shadcn/ui", "Claude Code", "Cursor"],
+    previews: [
+      {
+        label: "Alpha Supreme Services",
+        video: "/demos/ass-demo.mp4",
+        description: "Onboarding, payroll, compliance, and workforce operations platform, all in one place.",
+        url: "https://ass.services/",
+      },
+    ],
   },
   {
     role: "AI Software Engineer",
@@ -282,19 +290,41 @@ export const experiences: Experience[] = [
       "Contributed to Agile sprint planning, production deployments, and React Native mobile development across the team.",
     ],
     stack: ["Next.js", "TypeScript", "Supabase", "Tailwind CSS", "shadcn/ui", "Material UI", "React Native"],
+    previews: [
+      {
+        label: "TaxMaverick",
+        video: "/demos/taxmaverick-demo.mp4",
+        description: "AI-powered tax advisory platform for tax firm owners.",
+        url: "https://taxmaverick.ai/",
+      },
+      {
+        label: "GaniTable",
+        video: "/demos/ganitable-demo.mp4",
+        description: "Storefronts and preorder event platform for home chefs.",
+        url: "https://ganitable.com/",
+      },
+    ],
   },
   {
     role: "Software Developer",
     company: "Freelance",
     location: "Remote",
     dates: "May 2022 to Dec 2024",
-    overview: "Enterprise HRIS, Point-of-Sale, and BSS applications for business clients.",
+    overview: "Enterprise HRIS, Point-of-Sale, and ESS applications for business clients.",
     points: [
-      "Developed and maintained enterprise HRIS, Point-of-Sale (POS), and BSS applications for business clients.",
+      "Developed and maintained enterprise HRIS, Point-of-Sale (POS), and ESS applications for business clients.",
       "Shipped production fixes and features, including POS transaction data work, with Sequelize, MySQL, and Material UI.",
       "Improved system performance and user experience by acting on real-time client feedback.",
     ],
     stack: ["React", "Node.js", "Sequelize", "MySQL", "Material UI"],
+    previews: [
+      {
+        label: "Rafael Catering",
+        video: "/demos/rafael-catering-demo.mp4",
+        description: "Kitchen operations and food-safety portal with HACCP logs, fridge checks, procedures, and forms.",
+        url: "https://rafael-catering-web.vercel.app/",
+      },
+    ],
   },
   {
     role: "SAP ABAP Developer Intern",
