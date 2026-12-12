@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-12T20:55:00+08:00",
+  "title": "Design System: Jayson Caburatan Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "navy-ground": { "role": "neutral", "displayName": "Navy Ground", "canonical": "#0b0f17", "cssVar": "--bg", "theme": "dark", "tonalRamp": ["#0b0f17", "#111622", "#1c2433", "#2c3546", "#4a5568", "#7d8798", "#b5bcc8", "#e8ebf0"] },
+      "navy-band": { "role": "neutral", "displayName": "Navy Band", "canonical": "#0d121b", "cssVar": "--bg-band", "theme": "dark", "tonalRamp": ["#0b0f17", "#111622", "#1c2433", "#2c3546", "#4a5568", "#7d8798", "#b5bcc8", "#e8ebf0"] },
+      "navy-panel": { "role": "neutral", "displayName": "Navy Panel", "canonical": "#111622", "cssVar": "--surface", "theme": "dark", "tonalRamp": ["#0b0f17", "#111622", "#1c2433", "#2c3546", "#4a5568", "#7d8798", "#b5bcc8", "#e8ebf0"] },
+      "navy-panel-raised": { "role": "neutral", "displayName": "Navy Panel Raised", "canonical": "#161c2a", "cssVar": "--surface-2", "theme": "dark", "tonalRamp": ["#0b0f17", "#111622", "#1c2433", "#2c3546", "#4a5568", "#7d8798", "#b5bcc8", "#e8ebf0"] },
+      "hairline": { "role": "neutral", "displayName": "Hairline", "canonical": "rgb(243 239 230 / 0.08)", "cssVar": "--line", "theme": "dark", "tonalRamp": ["#24272b", "#3a3c40", "#55575a", "#727375", "#929291", "#b3b1ad", "#d4d1ca", "#f3efe6"] },
+      "hairline-strong": { "role": "neutral", "displayName": "Hairline Strong", "canonical": "rgb(243 239 230 / 0.16)", "cssVar": "--line-strong", "theme": "dark", "tonalRamp": ["#24272b", "#3a3c40", "#55575a", "#727375", "#929291", "#b3b1ad", "#d4d1ca", "#f3efe6"] },
+      "bone-ink": { "role": "neutral", "displayName": "Bone Ink", "canonical": "#f3efe6", "cssVar": "--ink", "theme": "dark", "tonalRamp": ["#2a2822", "#45423a", "#635f55", "#847f73", "#a6a194", "#c6c1b5", "#e2ddd2", "#f3efe6"] },
+      "slate-body": { "role": "neutral", "displayName": "Slate Body", "canonical": "#a3acba", "cssVar": "--body", "theme": "dark", "tonalRamp": ["#1f242c", "#333a45", "#4a5361", "#636d7d", "#7d8798", "#a3acba", "#c9cfd8", "#eef0f3"] },
+      "slate-muted": { "role": "neutral", "displayName": "Slate Muted", "canonical": "#7d8798", "cssVar": "--muted", "theme": "dark", "tonalRamp": ["#1f242c", "#333a45", "#4a5361", "#636d7d", "#7d8798", "#a3acba", "#c9cfd8", "#eef0f3"] },
+      "steel-vs": { "role": "secondary", "displayName": "Steel vs", "canonical": "#7f95b5", "cssVar": "--vs", "theme": "dark", "tonalRamp": ["#1b2230", "#2c3850", "#425473", "#5a7090", "#7f95b5", "#a3b4cc", "#c8d3e2", "#ecf0f6"] },
+      "signal-gold": { "role": "primary", "displayName": "Signal Gold", "canonical": "#e2b93b", "cssVar": "--accent", "theme": "both", "tonalRamp": ["#2e2408", "#4f3d0c", "#8a6610", "#b58c1c", "#e2b93b", "#ecc650", "#f3dc93", "#fbf3d9"] },
+      "signal-gold-hover": { "role": "primary", "displayName": "Signal Gold Hover", "canonical": "#ecc650", "cssVar": "--accent-hover", "theme": "dark", "tonalRamp": ["#2e2408", "#4f3d0c", "#8a6610", "#b58c1c", "#e2b93b", "#ecc650", "#f3dc93", "#fbf3d9"] },
+      "signal-gold-ink": { "role": "primary", "displayName": "Ink on Gold", "canonical": "#0b0f17", "cssVar": "--accent-ink", "theme": "both", "tonalRamp": ["#0b0f17", "#111622", "#1c2433", "#2c3546", "#4a5568", "#7d8798", "#b5bcc8", "#e8ebf0"] },
+      "nav-glass": { "role": "neutral", "displayName": "Nav Glass", "canonical": "rgb(17 22 34 / 0.78)", "cssVar": "--nav", "theme": "dark", "tonalRamp": ["#0b0f17", "#111622", "#1c2433", "#2c3546", "#4a5568", "#7d8798", "#b5bcc8", "#e8ebf0"] },
+      "paper-ground": { "role": "neutral", "displayName": "Paper Ground", "canonical": "#f4f1ea", "cssVar": "--bg", "theme": "light", "tonalRamp": ["#2a2720", "#46423a", "#6a655b", "#918b7f", "#b8b2a5", "#dcd7cc", "#efebe2", "#fbf9f4"] },
+      "paper-band": { "role": "neutral", "displayName": "Paper Band", "canonical": "#efebe2", "cssVar": "--bg-band", "theme": "light", "tonalRamp": ["#2a2720", "#46423a", "#6a655b", "#918b7f", "#b8b2a5", "#dcd7cc", "#efebe2", "#fbf9f4"] },
+      "paper-panel": { "role": "neutral", "displayName": "Paper Panel", "canonical": "#fbf9f4", "cssVar": "--surface", "theme": "light", "tonalRamp": ["#2a2720", "#46423a", "#6a655b", "#918b7f", "#b8b2a5", "#dcd7cc", "#efebe2", "#fbf9f4"] },
+      "paper-panel-raised": { "role": "neutral", "displayName": "Paper Panel Raised", "canonical": "#f1ede4", "cssVar": "--surface-2", "theme": "light", "tonalRamp": ["#2a2720", "#46423a", "#6a655b", "#918b7f", "#b8b2a5", "#dcd7cc", "#efebe2", "#fbf9f4"] },
+      "paper-hairline": { "role": "neutral", "displayName": "Paper Hairline", "canonical": "rgb(11 15 23 / 0.1)", "cssVar": "--line", "theme": "light", "tonalRamp": ["#0b0f17", "#1c2433", "#3a4252", "#5f697a", "#8d95a3", "#b9bec7", "#dcdcd8", "#ecebe6"] },
+      "paper-hairline-strong": { "role": "neutral", "displayName": "Paper Hairline Strong", "canonical": "rgb(11 15 23 / 0.2)", "cssVar": "--line-strong", "theme": "light", "tonalRamp": ["#0b0f17", "#1c2433", "#3a4252", "#5f697a", "#8d95a3", "#b9bec7", "#dcdcd8", "#ecebe6"] },
+      "paper-ink": { "role": "neutral", "displayName": "Paper Ink", "canonical": "#0f141e", "cssVar": "--ink", "theme": "light", "tonalRamp": ["#0f141e", "#1f2633", "#333c4c", "#475163", "#5f697a", "#8d95a3", "#c3c8d0", "#eef0f3"] },
+      "paper-body": { "role": "neutral", "displayName": "Paper Body", "canonical": "#475163", "cssVar": "--body", "theme": "light", "tonalRamp": ["#0f141e", "#1f2633", "#333c4c", "#475163", "#5f697a", "#8d95a3", "#c3c8d0", "#eef0f3"] },
+      "paper-muted": { "role": "neutral", "displayName": "Paper Muted", "canonical": "#5f697a", "cssVar": "--muted", "theme": "light", "tonalRamp": ["#0f141e", "#1f2633", "#333c4c", "#475163", "#5f697a", "#8d95a3", "#c3c8d0", "#eef0f3"] },
+      "paper-vs": { "role": "secondary", "displayName": "Paper Steel vs", "canonical": "#5a7090", "cssVar": "--vs", "theme": "light", "tonalRamp": ["#1b2230", "#2c3850", "#425473", "#5a7090", "#7f95b5", "#a3b4cc", "#c8d3e2", "#ecf0f6"] },
+      "paper-gold-hover": { "role": "primary", "displayName": "Paper Gold Hover", "canonical": "#d6ab2a", "cssVar": "--accent-hover", "theme": "light", "tonalRamp": ["#2e2408", "#4f3d0c", "#8a6610", "#b58c1c", "#d6ab2a", "#e2b93b", "#f3dc93", "#fbf3d9"] },
+      "paper-gold-text": { "role": "primary", "displayName": "Gold Text on Paper", "canonical": "#8a6610", "cssVar": "--accent-text", "theme": "light", "tonalRamp": ["#2e2408", "#4f3d0c", "#8a6610", "#b58c1c", "#d6ab2a", "#e2b93b", "#f3dc93", "#fbf3d9"] },
+      "paper-nav-glass": { "role": "neutral", "displayName": "Paper Nav Glass", "canonical": "rgb(251 249 244 / 0.82)", "cssVar": "--nav", "theme": "light", "tonalRamp": ["#2a2720", "#46423a", "#6a655b", "#918b7f", "#b8b2a5", "#dcd7cc", "#efebe2", "#fbf9f4"] }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "The hero's two-line role headline only." },
+      "headline": { "displayName": "Headline", "purpose": "Section titles above the split section rule." },
+      "title": { "displayName": "Title", "purpose": "Decision card titles, project names, skill group labels, the email address." },
+      "role": { "displayName": "Role", "purpose": "Experience role lines; company in regular weight body color." },
+      "body-lead": { "displayName": "Body Lead", "purpose": "Hero intro, experience overviews, contact pitch." },
+      "body": { "displayName": "Body", "purpose": "Card descriptions, decision explanations, bullets." },
+      "label": { "displayName": "Label", "purpose": "Nav links, pill buttons, meta lines." },
+      "caption": { "displayName": "Caption", "purpose": "Small tech pills, diagram tile captions, contact row labels." },
+      "mono": { "displayName": "Mono", "purpose": "Dates, the rail counter, the live local time. Tabular numerals." }
+    },
+    "shadows": [
+      { "name": "seat", "value": "var(--shadow)", "dark": "0 1px 0 rgb(255 255 255 / 0.03) inset, 0 24px 48px -24px rgb(0 0 0 / 0.6)", "light": "0 1px 0 rgb(255 255 255 / 0.6) inset, 0 24px 48px -28px rgb(15 20 30 / 0.25)", "purpose": "Nav pill, cards, contact list, portrait, phone frames." },
+      { "name": "stack-lip", "value": "0 -12px 40px -20px rgb(0 0 0 / 0.45), var(--shadow)", "purpose": "Sticky Engineering Decision cards, so each overlaps the one beneath." }
+    ],
+    "motion": [
+      { "name": "ease-out-expo", "value": "cubic-bezier(0.16, 1, 0.3, 1)", "purpose": "Every entrance, reveal, and screenshot lift." },
+      { "name": "rise", "value": "0.9s ease-out-expo; from translateY(18px) blur(6px) opacity 0; delay i*80ms+60ms", "purpose": "Hero load stagger." },
+      { "name": "reveal", "value": "opacity and translateY(20px), 0.8s ease-out-expo", "purpose": "Scroll reveal on [data-reveal]; content visible without JS." },
+      { "name": "hover-color", "value": "200ms ease", "purpose": "Border, text, and fill color changes on interactive elements." },
+      { "name": "preview-lift", "value": "700ms ease-out-expo", "purpose": "Screenshot frames rise on project card hover." },
+      { "name": "theme-swap", "value": "background-color and color 0.3s ease", "purpose": "Body transition when the theme toggles." }
+    ],
+    "breakpoints": [
+      { "name": "sm", "value": "640px" },
+      { "name": "lg", "value": "1024px" }
+    ],
+    "focus": { "value": "outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 6px", "purpose": "Global :focus-visible ring in Signal Gold." },
+    "backdrop": { "value": "backdrop-filter: blur(24px)", "purpose": "Nav pill and mobile menu over translucent panel color." }
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Gold pill for the one primary action in a region.",
+      "html": "<a class=\"ds-btn-primary\" href=\"#contact\">Contact me</a>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; height: 48px; padding: 0 28px; border-radius: 9999px; background: var(--accent, #e2b93b); color: var(--accent-ink, #0b0f17); font: 600 0.9375rem/1 Geist, ui-sans-serif, system-ui, sans-serif; text-decoration: none; transition: background-color 200ms, transform 200ms; } .ds-btn-primary:hover { background: var(--accent-hover, #ecc650); } .ds-btn-primary:active { transform: scale(0.98); } .ds-btn-primary:focus-visible { outline: 2px solid var(--accent, #e2b93b); outline-offset: 3px; }"
+    },
+    {
+      "name": "Outline Button",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "Secondary action beside a primary, such as Copy email.",
+      "html": "<button class=\"ds-btn-outline\" type=\"button\">Copy email</button>",
+      "css": ".ds-btn-outline { display: inline-flex; align-items: center; gap: 8px; height: 48px; padding: 0 24px; border-radius: 9999px; border: 1px solid var(--line-strong, rgb(243 239 230 / 0.16)); background: transparent; color: var(--ink, #f3efe6); font: 500 0.9375rem/1 Geist, ui-sans-serif, system-ui, sans-serif; cursor: pointer; transition: border-color 200ms; } .ds-btn-outline:hover { border-color: var(--ink, #f3efe6); } .ds-btn-outline:active { transform: scale(0.98); } .ds-btn-outline:focus-visible { outline: 2px solid var(--accent, #e2b93b); outline-offset: 3px; }"
+    },
+    {
+      "name": "Link Pill",
+      "kind": "button",
+      "refersTo": "button-link-pill",
+      "description": "Live and GitHub links on project cards.",
+      "html": "<a class=\"ds-link-pill\" href=\"#\">Live<svg width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 17 17 7M8 7h9v9\"/></svg></a>",
+      "css": ".ds-link-pill { display: inline-flex; align-items: center; gap: 6px; height: 36px; padding: 0 14px; border-radius: 9999px; border: 1px solid var(--line-strong, rgb(243 239 230 / 0.16)); color: var(--ink, #f3efe6); font: 500 0.8125rem/1 Geist, ui-sans-serif, system-ui, sans-serif; text-decoration: none; transition: border-color 200ms; } .ds-link-pill:hover { border-color: var(--ink, #f3efe6); } .ds-link-pill:active { transform: scale(0.98); } .ds-link-pill:focus-visible { outline: 2px solid var(--accent, #e2b93b); outline-offset: 3px; }"
+    },
+    {
+      "name": "Icon Button",
+      "kind": "button",
+      "refersTo": "icon-button",
+      "description": "Circular hairline button for theme toggle, socials, and rail arrows.",
+      "html": "<button class=\"ds-icon-btn\" type=\"button\" aria-label=\"Next project\"><svg width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m9 18 6-6-6-6\"/></svg></button>",
+      "css": ".ds-icon-btn { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 9999px; border: 1px solid var(--line, rgb(243 239 230 / 0.08)); background: transparent; color: var(--body, #a3acba); cursor: pointer; transition: border-color 200ms, color 200ms; } .ds-icon-btn:hover { border-color: var(--line-strong, rgb(243 239 230 / 0.16)); color: var(--ink, #f3efe6); } .ds-icon-btn:active { transform: scale(0.96); } .ds-icon-btn:disabled { opacity: 0.35; cursor: not-allowed; } .ds-icon-btn:focus-visible { outline: 2px solid var(--accent, #e2b93b); outline-offset: 3px; }"
+    },
+    {
+      "name": "Floating Nav",
+      "kind": "nav",
+      "refersTo": "nav-pill",
+      "description": "Glass pill nav with display-face name, section links, theme toggle, gold CTA.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Primary\"><a class=\"ds-nav-name\" href=\"#top\">Jayson Caburatan</a><ul class=\"ds-nav-links\"><li><a href=\"#work\" aria-current=\"true\">Work</a></li><li><a href=\"#decisions\">Decisions</a></li><li><a href=\"#experience\">Experience</a></li></ul><a class=\"ds-nav-cta\" href=\"#contact\">Contact me</a></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; height: 60px; max-width: 76rem; padding: 0 8px 0 24px; border-radius: 9999px; border: 1px solid var(--line, rgb(243 239 230 / 0.08)); background: var(--nav, rgb(17 22 34 / 0.78)); box-shadow: var(--shadow, 0 1px 0 rgb(255 255 255 / 0.03) inset, 0 24px 48px -24px rgb(0 0 0 / 0.6)); backdrop-filter: blur(24px); } .ds-nav-name { font-family: Archivo, Geist, sans-serif; font-stretch: 75%; font-weight: 800; text-transform: uppercase; letter-spacing: 0.01em; font-size: 1rem; color: var(--ink, #f3efe6); text-decoration: none; } .ds-nav-links { display: flex; gap: 4px; list-style: none; margin: 0; padding: 0; } .ds-nav-links a { display: block; padding: 8px 14px; border-radius: 9999px; font: 400 0.8125rem/1 Geist, ui-sans-serif, sans-serif; color: var(--body, #a3acba); text-decoration: none; transition: color 200ms; } .ds-nav-links a:hover, .ds-nav-links a[aria-current] { color: var(--ink, #f3efe6); } .ds-nav-links a:focus-visible, .ds-nav-name:focus-visible, .ds-nav-cta:focus-visible { outline: 2px solid var(--accent, #e2b93b); outline-offset: 3px; } .ds-nav-cta { display: inline-flex; align-items: center; height: 40px; padding: 0 20px; border-radius: 9999px; background: var(--accent, #e2b93b); color: var(--accent-ink, #0b0f17); font: 600 0.8125rem/1 Geist, ui-sans-serif, sans-serif; text-decoration: none; transition: background-color 200ms; } .ds-nav-cta:hover { background: var(--accent-hover, #ecc650); } .ds-nav-cta:active { transform: scale(0.98); }"
+    },
+    {
+      "name": "Tech Pill",
+      "kind": "chip",
+      "refersTo": "tech-pill",
+      "description": "Hairline pill with a monochrome brand mark naming a technology.",
+      "html": "<ul class=\"ds-tech-list\"><li><span class=\"ds-tech-pill\"><svg width=\"11\" height=\"11\" viewBox=\"0 0 24 24\" fill=\"currentColor\" aria-hidden=\"true\"><circle cx=\"12\" cy=\"12\" r=\"9\"/></svg>Convex</span></li><li><span class=\"ds-tech-pill\">RBAC</span></li></ul>",
+      "css": ".ds-tech-list { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 0; padding: 0; } .ds-tech-pill { display: inline-flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; border-radius: 9999px; border: 1px solid var(--line, rgb(243 239 230 / 0.08)); background: color-mix(in srgb, var(--surface-2, #161c2a) 60%, transparent); color: var(--body, #a3acba); font: 400 0.75rem/1 Geist, ui-sans-serif, sans-serif; white-space: nowrap; } .ds-tech-pill svg { color: var(--muted, #7d8798); flex-shrink: 0; } .ds-tech-pill:hover { border-color: var(--line-strong, rgb(243 239 230 / 0.16)); } .ds-tech-pill:focus-visible { outline: 2px solid var(--accent, #e2b93b); outline-offset: 3px; }"
+    },
+    {
+      "name": "Section Heading",
+      "kind": "custom",
+      "description": "Display-face section title with an aside and the two-tone section rule.",
+      "html": "<div class=\"ds-section-head\"><div class=\"ds-section-row\"><h2>Selected Work</h2><p class=\"ds-counter\"><span>01</span> / 07</p></div><div class=\"ds-rule\" aria-hidden=\"true\"><span></span></div></div>",
+      "css": ".ds-section-row { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 16px 24px; } .ds-section-row h2 { margin: 0; font-family: Archivo, Geist, sans-serif; font-stretch: 75%; font-weight: 800; text-transform: uppercase; letter-spacing: -0.012em; line-height: 0.95; font-size: clamp(2.5rem, 5.2vw, 4rem); color: var(--ink, #f3efe6); } .ds-counter { margin: 0; font: 400 0.75rem/1 'Geist Mono', ui-monospace, monospace; font-variant-numeric: tabular-nums; color: var(--muted, #7d8798); } .ds-counter span { color: var(--ink, #f3efe6); } .ds-rule { position: relative; margin-top: 20px; height: 1px; background: var(--line, rgb(243 239 230 / 0.08)); } .ds-rule span { position: absolute; inset: 0 auto 0 0; width: min(24rem, 36%); background: var(--line-strong, rgb(243 239 230 / 0.16)); }"
+    },
+    {
+      "name": "Decision Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Passed-over versus chosen trade-off with paired wireframe tiles.",
+      "html": "<article class=\"ds-decision\"><h3>Per-tenant databases <span class=\"ds-vs\">vs</span> Org-scoped multi-tenancy</h3><div class=\"ds-tiles\"><div class=\"ds-tile\"><svg viewBox=\"0 0 160 96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.25\" stroke-linecap=\"round\" aria-hidden=\"true\"><rect x=\"20\" y=\"16\" width=\"26\" height=\"16\" rx=\"3\"/><rect x=\"67\" y=\"16\" width=\"26\" height=\"16\" rx=\"3\"/><rect x=\"114\" y=\"16\" width=\"26\" height=\"16\" rx=\"3\"/><path d=\"M33 32v24M80 32v24M127 32v24\" opacity=\"0.6\"/></svg><p class=\"ds-tile-name\">Per-tenant databases</p><p class=\"ds-tile-meta\">Passed over</p></div><div class=\"ds-tile ds-tile-chosen\"><svg viewBox=\"0 0 160 96\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.25\" stroke-linecap=\"round\" aria-hidden=\"true\"><rect x=\"20\" y=\"16\" width=\"26\" height=\"16\" rx=\"3\"/><rect x=\"67\" y=\"16\" width=\"26\" height=\"16\" rx=\"3\"/><rect x=\"114\" y=\"16\" width=\"26\" height=\"16\" rx=\"3\"/><path d=\"M33 32c0 20 47 12 47 30M127 32c0 20-47 12-47 30M80 32v30\"/><ellipse cx=\"80\" cy=\"68\" rx=\"14\" ry=\"4\"/></svg><p class=\"ds-tile-name\">Org-scoped multi-tenancy</p><p class=\"ds-tile-meta\">Chosen</p></div></div></article>",
+      "css": ".ds-decision { max-width: 36rem; padding: 32px; border-radius: 24px; border: 1px solid var(--line, rgb(243 239 230 / 0.08)); background: var(--surface, #111622); box-shadow: 0 -12px 40px -20px rgb(0 0 0 / 0.45), var(--shadow, 0 1px 0 rgb(255 255 255 / 0.03) inset, 0 24px 48px -24px rgb(0 0 0 / 0.6)); transition: border-color 300ms; } .ds-decision:hover { border-color: var(--line-strong, rgb(243 239 230 / 0.16)); } .ds-decision h3 { margin: 0; font-family: Archivo, Geist, sans-serif; font-stretch: 75%; font-weight: 800; text-transform: uppercase; letter-spacing: -0.012em; line-height: 1.02; font-size: clamp(1.6rem, 2.8vw, 2.25rem); color: var(--ink, #f3efe6); } .ds-vs { color: var(--vs, #7f95b5); } .ds-tiles { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-top: 24px; } .ds-tile { padding: 16px; border-radius: 12px; border: 1px solid var(--line, rgb(243 239 230 / 0.08)); color: var(--muted, #7d8798); } .ds-tile svg { display: block; width: 100%; height: auto; } .ds-tile-chosen { border-color: var(--line-strong, rgb(243 239 230 / 0.16)); background: var(--surface-2, #161c2a); color: var(--ink, #f3efe6); } .ds-tile-name { margin: 12px 0 0; font: 400 0.875rem/1.375 Geist, ui-sans-serif, sans-serif; color: var(--body, #a3acba); } .ds-tile-chosen .ds-tile-name { font-weight: 500; color: var(--ink, #f3efe6); } .ds-tile-meta { margin: 4px 0 0; font: 400 0.75rem/1.5 Geist, ui-sans-serif, sans-serif; color: var(--muted, #7d8798); } .ds-decision:focus-visible { outline: 2px solid var(--accent, #e2b93b); outline-offset: 3px; }"
+    },
+    {
+      "name": "Contact Row",
+      "kind": "custom",
+      "description": "Row in the contact panel: circular icon, label over value, trailing arrow.",
+      "html": "<ul class=\"ds-contact\"><li><a class=\"ds-contact-row\" href=\"#\"><span class=\"ds-contact-icon\"><svg width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 15V3M7 10l5 5 5-5M5 21h14\"/></svg></span><span class=\"ds-contact-text\"><span class=\"ds-contact-label\">Resume</span><span class=\"ds-contact-value\">Download PDF</span></span></a></li></ul>",
+      "css": ".ds-contact { list-style: none; margin: 0; padding: 0; overflow: hidden; border-radius: 24px; border: 1px solid var(--line, rgb(243 239 230 / 0.08)); background: var(--surface, #111622); box-shadow: var(--shadow, 0 1px 0 rgb(255 255 255 / 0.03) inset, 0 24px 48px -24px rgb(0 0 0 / 0.6)); } .ds-contact li + li { border-top: 1px solid var(--line, rgb(243 239 230 / 0.08)); } .ds-contact-row { display: flex; align-items: center; gap: 16px; padding: 18px 24px; text-decoration: none; transition: background-color 200ms; } .ds-contact-row:hover { background: var(--surface-2, #161c2a); } .ds-contact-row:active { background: var(--surface-2, #161c2a); } .ds-contact-row:focus-visible { outline: 2px solid var(--accent, #e2b93b); outline-offset: -2px; } .ds-contact-icon { display: grid; place-items: center; width: 40px; height: 40px; flex-shrink: 0; border-radius: 9999px; border: 1px solid var(--line, rgb(243 239 230 / 0.08)); color: var(--body, #a3acba); } .ds-contact-row:hover .ds-contact-icon { color: var(--ink, #f3efe6); } .ds-contact-label { display: block; font: 400 0.75rem/1.5 Geist, ui-sans-serif, sans-serif; color: var(--muted, #7d8798); } .ds-contact-value { display: block; font: 400 0.9375rem/1.4 Geist, ui-sans-serif, sans-serif; color: var(--ink, #f3efe6); }"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Decision Spec Sheet",
+    "overview": "The page reads like an engineer's specification sheet: a deep navy ground, raised panels drawn with single hairlines, and condensed uppercase headings set like stamped part labels. Everything is quiet and measured so the content (live products, dated roles, and the trade-offs behind them) carries the weight. One gold signal marks the action to take and the role held now; nothing else is allowed to be gold.\n\nDepth comes from tone and hairlines, not from decoration. Panels step up one shade from the ground, borders are translucent bone at 8% or 16%, and a single soft drop keeps cards seated without lifting them into a \"floating card\" aesthetic. Illustrations are line-drawn wireframe diagrams in `currentColor`, so they inherit the panel's ink and work identically in both themes.\n\nThe world rejects the generic gradient-hero developer template: no gradient text, no glowing blobs, no neon accents, no emoji. A paper light theme (warm off-white ground, near-black ink) mirrors the dark world token for token; dark is the default.",
+    "keyCharacteristics": [
+      "Deep navy ground with one-shade-up panels and translucent bone hairlines.",
+      "Condensed (75% width) weight-800 uppercase Archivo for every heading; Geist for everything you read.",
+      "One gold signal: primary pills, the current-role dot, selection, and focus rings.",
+      "Pills everywhere you click; large soft radii on panels.",
+      "Line-drawn `currentColor` diagrams, monochrome tech marks.",
+      "Motion is one load stagger and one scroll reveal, both with an expo ease-out, both disabled under reduced motion."
+    ],
+    "rules": [
+      { "name": "The One Signal Rule", "body": "Gold appears only on the primary action, the current-role dot, selection, and focus. If a second element on screen is gold for decoration, it is wrong.", "section": "colors" },
+      { "name": "The Hairline Rule", "body": "Borders are always 1px and always translucent ink (8% resting, 16% hover or chosen); never a solid gray, never thicker.", "section": "colors" },
+      { "name": "The Stamped Label Rule", "body": "Every heading, from the hero to a skill group, uses the condensed uppercase display face; nothing a visitor reads as prose ever does.", "section": "typography" },
+      { "name": "The Ticking Figures Rule", "body": "Mono is for numbers that count or align (dates, counters, clocks), never for labels or decoration.", "section": "typography" },
+      { "name": "The Seated, Not Floating Rule", "body": "There is one shadow, and it seats an element on the ground; depth beyond that comes from tone, never from stacking more or darker shadows.", "section": "elevation" }
+    ],
+    "dos": [
+      "Do set every heading through `.font-display` (Archivo at 75% width, weight 800, uppercase, -0.012em).",
+      "Do keep gold (#e2b93b) to primary pills, the current-role dot, selection, and focus; use #8a6610 when gold must be read as text on paper.",
+      "Do draw every border as a 1px translucent hairline (8% resting, 16% hover or chosen).",
+      "Do put text on gold in navy #0b0f17 in both themes.",
+      "Do use Geist Mono with tabular numerals only for dates, counters, and clocks.",
+      "Do make interactive elements full pills or circles, and step container radii down as they nest (28, 24, 20, 16, 12px).",
+      "Do draw illustrations as line diagrams in `currentColor` so they follow the theme.",
+      "Do define every color as a token with both a dark and a paper value; never hard-code a theme color in a component.",
+      "Do wrap all motion in the expo ease-out (`cubic-bezier(0.16, 1, 0.3, 1)`) and turn it off under `prefers-reduced-motion`."
+    ],
+    "donts": [
+      "Don't use gradient text, glowing blobs, neon accents, or the gradient-hero developer template.",
+      "Don't add a second accent color or tint sections with gold.",
+      "Don't stack heavier or extra shadows; the Seat shadow is the only elevation (plus the stack lip on Decision cards).",
+      "Don't set prose, buttons, or labels in the display face; it is for headings, the brand name, and the email address only.",
+      "Don't put small uppercase labels or kickers above section titles; the title and its rule open each section.",
+      "Don't show brand marks in full color outside the Experience stacks."
+    ]
+  }
+}
