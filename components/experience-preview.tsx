@@ -67,16 +67,18 @@ export function ExperiencePreview({ previews }: { previews: Previews }) {
           <p className="text-[0.8125rem] leading-relaxed text-body">
             <span className="font-medium text-ink">{current.label}.</span> {current.description}
           </p>
-          <a
-            href={current.url}
-            target="_blank"
-            rel="noopener noreferrer"
-            aria-label={`Visit ${current.label}`}
-            className="inline-flex shrink-0 items-center gap-1 text-[0.8125rem] font-medium text-ink link-underline"
-          >
-            Visit
-            <ArrowUpRight size={13} />
-          </a>
+          {current.url ? (
+            <a
+              href={current.url}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Visit ${current.label}`}
+              className="inline-flex shrink-0 items-center gap-1 text-[0.8125rem] font-medium text-ink link-underline"
+            >
+              Visit
+              <ArrowUpRight size={13} />
+            </a>
+          ) : null}
         </div>
       </div>
     </div>

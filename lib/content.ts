@@ -235,7 +235,7 @@ export type Experience = {
   overview: string;
   points: string[];
   stack: string[];
-  previews?: { label: string; video: string; description: string; url: string }[];
+  previews?: { label: string; video: string; description: string; url?: string }[];
 };
 
 export const experiences: Experience[] = [
@@ -276,6 +276,13 @@ export const experiences: Experience[] = [
       "Used AI-assisted workflows (Cursor, Claude Code) to speed up debugging and boilerplate, shipping 4+ features per sprint.",
     ],
     stack: ["React Native", "Next.js", "TypeScript", "Tailwind CSS", "shadcn/ui", "Zustand", "React Query", "Node.js", "Express", "PostgreSQL"],
+    previews: [
+      {
+        label: "AFS Fleet",
+        video: "/demos/afsfleet-demo.mp4",
+        description: "Fleet management platform for service orders, inventory, and technician work.",
+      },
+    ],
   },
   {
     role: "Frontend Developer",
