@@ -14,13 +14,14 @@ function subscribe(onChange: () => void) {
   return () => window.clearInterval(id);
 }
 
-export function LocalTime() {
+export function LocalTime({ bare = false }: { bare?: boolean }) {
   const time = useSyncExternalStore(
     subscribe,
     () => formatter.format(Date.now()),
     () => null,
   );
   if (!time) return null;
+  if (bare) return <span className="font-mono tabular">{time}</span>;
   return <span className="font-mono tabular text-ink"> · {time} now</span>;
 }
 
