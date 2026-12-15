@@ -23,7 +23,7 @@ export const navItems = [
 export type Shot = { src: string; alt: string; width: number; height: number };
 
 export type Preview =
-  | { layout: "desktop"; main: Shot }
+  | { layout: "desktop"; main: Shot; video?: string }
   | { layout: "combo"; main: Shot; phone: Shot }
   | { layout: "phones"; phones: Shot[] };
 
@@ -52,6 +52,7 @@ export const projects: Project[] = [
     repoUrl: "https://github.com/jmontierde/sellora",
     preview: {
       layout: "desktop",
+      video: "/demos/sellora-demo.mp4",
       main: {
         src: "/work/sellora/cover.jpg",
         alt: "Sellora merchant dashboard with revenue, orders, and top products",
@@ -72,6 +73,7 @@ export const projects: Project[] = [
     repoUrl: "https://github.com/jmontierde/worklyst",
     preview: {
       layout: "desktop",
+      video: "/demos/worklyst-demo.mp4",
       main: {
         src: "/work/worklyst/dashboard.jpg",
         alt: "Worklyst organization dashboard with project progress and task health",
@@ -139,45 +141,6 @@ export const projects: Project[] = [
         alt: "SentiAI conversation screen",
         width: 1200,
         height: 683,
-      },
-    },
-  },
-  {
-    slug: "delicia",
-    title: "Delicia",
-    tagline: "Recipe Discovery App",
-    domains: ["Content Browsing", "Step-by-Step Cooking"],
-    description:
-      "A recipe app for discovering dishes and following them through to the plate, built around a clear browse-and-cook flow.",
-    stack: ["Next.js", "TypeScript", "Tailwind CSS"],
-    liveUrl: "https://delicia-recipes.vercel.app/",
-    repoUrl: "https://github.com/jmontierde/delicia-recipes",
-    preview: {
-      layout: "desktop",
-      main: {
-        src: "/work/delicia/cover.jpg",
-        alt: "Delicia homepage with a food photograph and headline",
-        width: 1600,
-        height: 809,
-      },
-    },
-  },
-  {
-    slug: "vaping-sidewalk",
-    title: "Vaping Sidewalk",
-    tagline: "eCommerce Storefront",
-    domains: ["Catalog", "Checkout", "REST API"],
-    description:
-      "An online shop for browsing the catalog and checking out: a React storefront backed by a Node.js and Express API with MongoDB for catalog data.",
-    stack: ["React", "Node.js", "Express", "MongoDB"],
-    liveUrl: "https://vapingsidewalk-client.onrender.com/",
-    preview: {
-      layout: "desktop",
-      main: {
-        src: "/work/vaping/cover.jpg",
-        alt: "Vaping Sidewalk storefront homepage",
-        width: 1600,
-        height: 809,
       },
     },
   },
@@ -344,23 +307,18 @@ export const experiences: Experience[] = [
   },
 ];
 
-export const skillGroups = [
-  { label: "Languages", items: ["TypeScript", "JavaScript", "Python", "SQL"] },
+export type SkillGroup = { label: string; items: string[]; featured?: boolean };
+
+export const skillGroups: SkillGroup[] = [
   {
-    label: "Frontend & Mobile",
-    items: [
-      "HTML",
-      "CSS",
-      "React",
-      "Next.js",
-      "React Native (Expo)",
-      "Redux",
-      "Zustand",
-      "React Query",
-      "Tailwind CSS",
-      "shadcn/ui",
-      "Material UI",
-    ],
+    label: "Every day",
+    featured: true,
+    items: ["Next.js", "React", "TypeScript", "Node.js", "Supabase", "Convex", "PostgreSQL", "React Query", "Tailwind CSS", "Stripe"],
   },
-  { label: "Backend & Databases", items: ["Node.js", "Supabase", "Convex"] },
-] as const;
+  { label: "Languages", items: ["JavaScript", "Python", "SQL", "HTML", "CSS"] },
+  { label: "Front end", items: ["Redux", "Zustand", "shadcn/ui", "Material UI"] },
+  { label: "Back end and data", items: ["Express", "MongoDB", "MySQL", "Sequelize", "Clerk Auth"] },
+  { label: "AI tools", items: ["Claude Code", "Cursor", "Codex", "OpenAI API"] },
+  { label: "Mobile", items: ["React Native", "Expo"] },
+  { label: "Tools and cloud", items: ["Git", "GitHub", "Vercel", "Figma", "Vitest", "Playwright"] },
+];

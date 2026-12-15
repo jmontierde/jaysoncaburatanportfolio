@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { projects, type Project } from "@/lib/content";
 import { ArrowUpRight, GitHubIcon, Globe } from "./icons";
+import { LazyVideo } from "./lazy-video";
 import { SectionHeading } from "./section-heading";
 import { TechList } from "./tech-pill";
 import { RailSection, WorkRail, WorkRailControls } from "./work-rail";
@@ -25,6 +26,19 @@ function Preview({ project }: { project: Project }) {
             </div>
           ))}
         </div>
+      </div>
+    );
+  }
+
+  if (p.layout === "desktop" && p.video) {
+    return (
+      <div className="relative mt-7 aspect-video overflow-hidden rounded-2xl border border-line bg-bg">
+        <LazyVideo
+          src={p.video}
+          poster={p.main.src}
+          label={`${project.title} product demo`}
+          className="absolute inset-0 size-full object-contain"
+        />
       </div>
     );
   }

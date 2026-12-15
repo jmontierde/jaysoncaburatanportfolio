@@ -3,6 +3,7 @@
 import { useEffect, useState } from "react";
 import { navItems, site } from "@/lib/content";
 import { Close, Menu, Moon, Sun } from "./icons";
+import { LogoMark } from "./logo-mark";
 
 function toggleTheme() {
   const root = document.documentElement;
@@ -46,7 +47,12 @@ export function Nav() {
         aria-label="Primary"
         className="mx-auto flex h-14 max-w-[76rem] items-center justify-between gap-4 rounded-full border border-line bg-[var(--nav)] pl-5 pr-2 shadow-[var(--shadow)] backdrop-blur-xl sm:h-[3.75rem] sm:pl-6"
       >
-        <a href="#top" className="font-display text-[0.95rem] tracking-[0.01em] sm:text-base" onClick={() => setOpen(false)}>
+        <a
+          href="#top"
+          className="flex items-center gap-2.5 font-display text-[0.95rem] tracking-[0.01em] sm:text-base"
+          onClick={() => setOpen(false)}
+        >
+          <LogoMark className="size-6 shrink-0 sm:size-7" />
           {site.name}
         </a>
 

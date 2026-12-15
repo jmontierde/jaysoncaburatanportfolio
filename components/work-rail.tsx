@@ -98,7 +98,7 @@ export function RailSection({ heading, children }: { heading: ReactNode; childre
 
   return (
     <RailContext.Provider value={{ sectionRef, trackRef, distance, pinned, index, setIndex }}>
-      <section id="work" ref={sectionRef} aria-labelledby="work-title" className={pinned ? "relative" : "py-24 sm:py-32"}>
+      <section id="work" ref={sectionRef} aria-labelledby="work-title" className={`relative z-10 rounded-t-[2rem] border-t border-line bg-bg shadow-[0_-32px_64px_-32px_rgb(0_0_0/0.45)] sm:rounded-t-[2.5rem] ${pinned ? "" : "py-24 sm:py-32"}`}>
         <div className={pinned ? "sticky top-0 flex h-svh flex-col justify-center overflow-hidden pt-20" : undefined}>
           {heading}
           {children}

@@ -27,7 +27,7 @@ Shows the reasoning, not only the output: real shipped projects with live links,
 ## Evidence on Hand
 - Portrait: `public/portrait.jpg` (1200×1200, studio headshot on white).
 - Resume: `public/jayson-caburatan-resume.pdf` (Dec 2026 version).
-- Project screenshots: `public/work/{sellora,worklyst,spendwise,chargy,sentiai,delicia,vaping}/`.
+- Project screenshots: `public/work/{sellora,worklyst,spendwise,chargy,sentiai}/`.
 - Resume metrics (confirmed): ~30% faster team delivery at Alpha Supreme, TaxMaverick used by 1,200+ tax professionals, ~25% faster page loads after the MUI to Tailwind migration, 4+ features per sprint at AFS.
 - No testimonials, client logos, or role/client product screenshots exist; do not fabricate them.
 

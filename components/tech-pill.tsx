@@ -6,6 +6,9 @@ import {
   siCursor,
   siExpo,
   siExpress,
+  siFigma,
+  siGit,
+  siGithub,
   siHtml5,
   siJavascript,
   siMapbox,
@@ -26,11 +29,12 @@ import {
   siSupabase,
   siTailwindcss,
   siTypescript,
+  siVercel,
   siVitest,
   type SimpleIcon,
 } from "simple-icons";
 
-const icons: Record<string, SimpleIcon> = {
+export const icons: Record<string, SimpleIcon> = {
   "Next.js": siNextdotjs,
   React: siReact,
   "React Native": siReact,
@@ -62,9 +66,13 @@ const icons: Record<string, SimpleIcon> = {
   "SAP ABAP": siSap,
   MySQL: siMysql,
   Sequelize: siSequelize,
+  Git: siGit,
+  GitHub: siGithub,
+  Vercel: siVercel,
+  Figma: siFigma,
 };
 
-function brandColor(hex: string) {
+export function brandColor(hex: string) {
   const [r, g, b] = [0, 2, 4].map((i) => {
     const c = parseInt(hex.slice(i, i + 2), 16) / 255;
     return c <= 0.03928 ? c / 12.92 : ((c + 0.055) / 1.055) ** 2.4;

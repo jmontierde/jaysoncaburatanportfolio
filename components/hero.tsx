@@ -1,6 +1,7 @@
 import type { CSSProperties } from "react";
 import Image from "next/image";
 import { experiences, site } from "@/lib/content";
+import { HeroStage } from "./hero-stage";
 import { ArrowDownRight, GitHubIcon, LinkedInIcon, Mail } from "./icons";
 
 const stagger = (i: number) => ({ "--i": i }) as CSSProperties;
@@ -15,7 +16,7 @@ const socials = [
 
 export function Hero() {
   return (
-    <section id="top" className="relative border-b border-line">
+    <HeroStage>
       <div className="mx-auto grid max-w-[76rem] items-center gap-12 px-5 pb-16 pt-32 sm:px-8 sm:pt-36 lg:grid-cols-12 lg:gap-10 lg:pb-24 lg:pt-40">
         <div className="lg:col-span-8">
           <h1 className="font-display rise text-[clamp(3rem,5.6vw,5.25rem)] leading-[0.92]" style={stagger(0)}>
@@ -79,6 +80,6 @@ export function Hero() {
           </figure>
         </div>
       </div>
-    </section>
+    </HeroStage>
   );
 }

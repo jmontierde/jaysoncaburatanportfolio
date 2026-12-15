@@ -5,6 +5,7 @@ import { Footer } from "@/components/footer";
 import { Hero } from "@/components/hero";
 import { Nav } from "@/components/nav";
 import { Reveal } from "@/components/reveal";
+import { ScrollProgress } from "@/components/scroll-progress";
 import { Skills } from "@/components/skills";
 import { Work } from "@/components/work";
 
@@ -17,10 +18,13 @@ export default function Home() {
       >
         Skip to content
       </a>
+      <ScrollProgress />
       <Nav />
       <main>
-        <Hero />
-        <Work />
+        <div className="relative">
+          <Hero />
+          <Work />
+        </div>
         <Decisions />
         <Experience />
         <Skills />
